@@ -3,12 +3,10 @@
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
 ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=@213.176.92.148:40647#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.166:8443?sni=usr-6b09ce88-api-v3.alcors.net&flow=xtls-rprx-vision&fp=firefox&security=tls#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?encryption=none&type=ws&path=%2F&security=tls&alpn=http%2F1.1&fp=chrome&sni=ifi1.modemjibi.com.#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&fp=chrome&type=ws&allowInsecure=0&sni=ifi1.modemjibi.com.#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ifi1.modemjibi.com.#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@89.167.2.185:993?security=tls&type=ws&path=%2F&alpn=http%2F1.1&sni=ifi1.modemjibi.com.&fp=chrome&encryption=none#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxejVkNkMzLTBaSjVwa2hmWXVuQUpn@204.174.100.19:1032#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+vless://ba52cc43-700d-4040-9444-29214c98e6e0@213.176.92.168:14430?encryption=none&host=213.176.92.168&path=/vless&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@83.143.112.79:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=lesson10.schoolpizorbz.xyz&fp=chrome&security=reality&pbk=IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA&sid=c9899c71959d69e4#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+vless://a7c34591-cc3c-49fb-a270-6f4ef8e12de3@fi3.nucu4ka.space:4443?encryption=none&security=reality&sni=bobaibiba.site&fp=chrome&pbk=s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg&sid=b6e0c5d0f2d5f45d&flow=xtls-rprx-vision#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+vless://57f7772d-f5d6-4d8f-992d-5fa5e0d6da55@193.188.21.253:14430?encryption=none&host=193.188.21.253&path=/vless&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@83.143.112.79:443?security=reality&encryption=none&pbk=IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=lesson10.schoolpizorbz.xyz&sid=c9899c71959d69e4#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@201.58.176.19:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=lesson9.schoolpizorbz.xyz&fp=chrome&security=reality&pbk=LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8&sid=06df4d3e93672c24#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://57f7772d-f5d6-4d8f-992d-5fa5e0d6da55@193.188.21.253:14430?encryption=none&host=193.188.21.253&path=%2Fvless&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?security=tls&fp=chrome&alpn=http%2F1.1&sni=ifi1.modemjibi.com.&type=ws&host=ifi1.modemjibi.com.&path=%2F&encryption=none#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?security=tls&type=ws&path=%2F&alpn=http%2F1.1&sni=ifi1.modemjibi.com.&fp=chrome&encryption=none#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
