@@ -2,8 +2,6 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.12:5269?security=reality&pbk=dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ&sid=9473acb8aaf08627&fp=chrome&sni=max.ru&type=tcp&headerType=none&host=max.ru&path=/#hamedp71%3A%3A%F0%9F%87%AA%F0%9F%87%AA
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.173:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=usr-6b09ce88-api-v3.alcors.net#hamedp71%3A%3A%F0%9F%87%AA%F0%9F%87%AA
-vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.32:5269?security=reality&type=tcp&packetEncoding=none&sni=max.ru&fp=chrome&sid=4b198dc3bfffb7af&pbk=meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA#hamedp71%3A%3A%F0%9F%87%AA%F0%9F%87%AA
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.166:8443?sni=usr-6b09ce88-api-v3.alcors.net&flow=xtls-rprx-vision&fp=firefox&security=tls#hamedp71%3A%3A%F0%9F%87%AA%F0%9F%87%AA
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.166:8443?security=tls&type=tcp&packetEncoding=xudp&sni=usr-6b09ce88-api-v3.alcors.net&fp=firefox&flow=xtls-rprx-vision#hamedp71%3A%3A%F0%9F%87%AA%F0%9F%87%AA
 vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.58.212.76:8443?security=reality&flow=xtls-rprx-vision&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976&fp=chrome&sni=frames.larchstatic.com&type=tcp&headerType=none&host=frames.larchstatic.com&path=/#hamedp71%3A%3A%F0%9F%87%AA%F0%9F%87%AA
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.181:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#hamedp71%3A%3A%F0%9F%87%AA%F0%9F%87%AA
