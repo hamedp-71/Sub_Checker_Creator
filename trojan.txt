@@ -2,7 +2,14 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?sni=a7x2a06a22.boredgamings.xyz&type=tcp#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
 trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?path=/2fc2ec03a65d451dffa4592d68c43a29?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=tls&alpn=http/1.1&insecure=0&host=ra-p1.victorycloud.ru&type=ws&allowInsecure=0&sni=ra-p1.victorycloud.ru#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
-trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?security=tls&sni=a7x2a06a22.boredgamings.xyz&alpn=h2#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
-trojan://QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ@gta.xelviro.ir:2087?alpn=http/1.1&fp=chrome&host=gtavi.xelviro.ir&path=/wss&security=tls&sni=gtavi.xelviro.ir&type=ws#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B1
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@muddy-frost-4e2d.vpnetwork3567.workers.dev:443?type=ws&security=tls&fp=chrome&host=muddy-frost-4e2d.vpnetwork3567.workers.dev&alpn=http/1.1#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%AA
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@dry-snowflake-b29f.vpnetwork3567.workers.dev:443?security=tls&sni=dry-snowflake-b29f.vpnetwork3567.workers.dev&alpn=http%2F1.1&type=ws&host=dry-snowflake-b29f.vpnetwork3567.workers.dev&path=%2F#hamedp71%3A%3A%F0%9F%87%B2%F0%9F%87%A9
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@lingering-fire-1fe9.vpnetwork3567.workers.dev:443?type=ws&security=tls&host=lingering-fire-1fe9.vpnetwork3567.workers.dev&alpn=http%2F1.1&fp=ios#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@dry-snowflake-b29f.vpnetwork3567.workers.dev:443?security=tls&sni=dry-snowflake-b29f.vpnetwork3567.workers.dev&alpn=http%2F1.1&type=ws&host=dry-snowflake-b29f.vpnetwork3567.workers.dev&path=%2F&fp=ios#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@172.67.199.12:443?type=ws&security=tls&sni=lingering-fire-1fe9.vpnetwork3567.workers.dev&alpn=http/1.1&host=lingering-fire-1fe9.vpnetwork3567.workers.dev&path=/#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@lingering-fire-1fe9.vpnetwork3567.workers.dev:443?path=/&security=tls&alpn=http/1.1&insecure=0&host=lingering-fire-1fe9.vpnetwork3567.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=lingering-fire-1fe9.vpnetwork3567.workers.dev#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@lingering-fire-1fe9.vpnetwork3567.workers.dev:443?type=ws&security=tls&sni=lingering-fire-1fe9.vpnetwork3567.workers.dev&alpn=http%2F1.1&host=lingering-fire-1fe9.vpnetwork3567.workers.dev&path=%2F&fp=edge#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@lingering-fire-1fe9.vpnetwork3567.workers.dev:443?type=ws&security=tls&fp=chrome&host=lingering-fire-1fe9.vpnetwork3567.workers.dev&alpn=http/1.1#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
 trojan://reinz@104.26.6.171:443?security=tls&sni=tsg3.pages.dev&type=ws&path=/?ed=2560&Host=tsg3.pages.dev#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F

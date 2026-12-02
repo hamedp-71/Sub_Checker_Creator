@@ -2,8 +2,12 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
+ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@172.105.39.124:7002#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
 vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?type=ws&host=13.140.56.100&path=/vless#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
-vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@in.smrtai.top:443?fp=chrome&path=%2F&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&security=reality&sid=6bdc8320&sni=www.cloudflare.com&type=tcp#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
-vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?encryption=none&host=13.140.56.100&path=/vless&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
-vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@178.212.35.198:443?fp=firefox&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&security=reality&sid=6bdc8320&sni=www.cloudflare.com&type=tcp#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
-vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?security=none&type=ws&path=%2Fvless&host=13.140.56.100&encryption=none#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
+vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?encryption=none&path=/vless&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
+vless://5417d0d9-ba23-42a1-9425-bba5567a85e3@194.61.31.126:2053?fp=chrome&pbk=5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI&security=reality&sid=83877c9bc8b1934e&sni=www.apple.com&type=tcp#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
+vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@187.127.191.9:8443?fp=qq&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM&security=reality&serviceName=ftp.debian.org&sni=ftp.debian.org&type=grpc#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
+vless://213224a4-6cd1-b7f4-8bbc-4f50e5ed847b@13.140.74.242:443?path=%2Fc54a815e676d9acc&security=tls&encryption=none&insecure=0&host=xray-ikmqcro3-rapid-river-6.cloady.io&fp=firefox&type=ws&allowInsecure=0&sni=xray-ikmqcro3-rapid-river-6.cloady.io#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
+vless://06a5afa1-2bbc-a5d1-1770-becd1089c636@xray-dmr3b3hy-calm-maple-7.cloady.io:443?security=tls&type=ws&path=%2F0175469f14317d82&host=xray-dmr3b3hy-calm-maple-7.cloady.io&sni=xray-dmr3b3hy-calm-maple-7.cloady.io&fp=chrome#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
+vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?security=none&type=ws&path=%2Fvless&encryption=none#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
+vless://213224a4-6cd1-b7f4-8bbc-4f50e5ed847b@13.140.74.242:443?security=tls&type=ws&path=%2Fc54a815e676d9acc&host=xray-ikmqcro3-rapid-river-6.cloady.io&sni=xray-ikmqcro3-rapid-river-6.cloady.io&fp=chrome&encryption=none#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
