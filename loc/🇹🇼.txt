@@ -2,4 +2,4 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@38.54.59.102:443#hamedp71%3A%3A%F0%9F%87%AA%F0%9F%87%AC
+vless://adac6223-170c-4f1c-8f52-88e5b4020673@156.245.236.104:59317?path=%2Fadac6223&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
