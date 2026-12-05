@@ -2,6 +2,7 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
+ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@172.105.39.124:7002#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
 vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?type=ws&host=13.140.56.100&path=/vless#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
 vless://5417d0d9-ba23-42a1-9425-bba5567a85e3@194.61.31.126:2053?fp=random&pbk=5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI&security=reality&sid=83877c9bc8b1934e&sni=www.apple.com&type=tcp#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
 vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@178.212.35.198:443?encryption=none&fp=random&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&security=reality&sid=6bdc8320&sni=www.cloudflare.com&type=tcp#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
