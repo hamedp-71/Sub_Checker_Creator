@@ -2,4 +2,4 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@185.181.61.35:8443?security=reality&type=tcp&sni=no1.nfnpx.online&fp=edge&flow=xtls-rprx-vision&sid=80658c8c412c90a1&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B4
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@185.181.61.35:8443?security=reality&type=tcp&sni=no1.nfnpx.online&fp=chrome&flow=xtls-rprx-vision&sid=80658c8c412c90a1&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ&encryption=none#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B4

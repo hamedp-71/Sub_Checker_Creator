@@ -2,26 +2,27 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@zhilegelian444.bpca2026.top:443?allowInsecure=1&sni=zhilegelian444.bpca2026.top&type=ws&host=zhilegelian444.bpca2026.top&path=/images#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@85.237.207.141:443?allowInsecure=1&sni=44-ml-2.ccc4vortex.top&type=ws&host=44-ml-2.ccc4vortex.top&path=/images#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@t2w2t2w2.bpca2026.top:443?allowInsecure=1&sni=t2w2t2w2.bpca2026.top&type=ws&host=t2w2t2w2.bpca2026.top&path=/images#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@206.189.151.133:443?allowInsecure=1&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&host=hkk-2-8hhh.ccc3cosmo.top&path=/images#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@165.22.87.79:443?allowInsecure=1&sni=0o3vr2n5k2.bpuk2026.top&type=ws&host=0o3vr2n5k2.bpuk2026.top&path=/images#hamedp71%3A%3A%F0%9F%87%AC%F0%9F%87%A7
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@45.192.200.133:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
-trojan://dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w@31.77.138.33:443?mode=gun&security=tls&alpn=h2&insecure=0&fp=chrome&type=grpc&serviceName=ajv&allowInsecure=0&sni=fl.global-cdn.org#hamedp71%3A%3A%F0%9F%87%AA%F0%9F%87%AA
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?sni=t06.emfast.top&type=tcp#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t06.emfast.top#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
-trojan://gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs@jpk.wentibuxiaobuda.xyz:9443?sni=jpk.wentibuxiaobuda.xyz&type=tcp#hamedp71%3A%3A%F0%9F%87%AF%F0%9F%87%B5
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t07.emfast.top#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?security=tls&sni=t06.emfast.top#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?type=tcp&security=tls&fp=chrome&sni=t06.emfast.top#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
-trojan://01MuG8j_x3TMOZmpJvKij6Vxsd3b2Jz0@3.163.157.14:443?type=ws&headerType=none&security=tls&encryption=none&sni=divzqy20ehetp.cloudfront.net&path=%2Ftrojan&host=divzqy20ehetp.cloudfront.net#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AA
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:8620?security=tls&sni=t07.emfast.top#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?allowInsecure=1&sni=t06.emfast.top&type=tcp#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?security=tls&sni=t06.emfast.top#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&sni=t29.emnode.top#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?type=tcp&security=tls&sni=t29.emnode.top&allowInsecure=1#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=chrome&sni=t21.emnode.top#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
+trojan://01MuG8j_x3TMOZmpJvKij6Vxsd3b2Jz0@3.163.157.14:443?type=ws&headerType=none&security=tls&encryption=none&sni=divzqy20ehetp.cloudfront.net&path=%2Ftrojan&host=divzqy20ehetp.cloudfront.net#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:8620?type=tcp&security=tls&fp=chrome&sni=t07.emfast.top#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
+trojan://01MuG8j_x3TMOZmpJvKij6Vxsd3b2Jz0@3.163.157.14:443?encryption=none&fp=firefox&headerType=none&host=divzqy20ehetp.cloudfront.net&path=%2Ftrojan&security=tls&sni=divzqy20ehetp.cloudfront.net&type=ws#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?type=tcp&security=tls&fp=chrome&sni=t06.emfast.top#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?type=tcp&security=tls&sni=t06.emfast.top#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?type=tcp&security=tls&fp=chrome&sni=t07.emfast.top#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?type=tcp&security=tls&sni=t07.emfast.top#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
-trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?sni=v2.bitfabric.cam&type=tcp&alpn=h2%2Chttp%2F1.1&fp=firefox#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?type=tcp&security=tls&fp=chrome&sni=t06.emfast.top#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
+trojan://7b3109586b86483e3cfbe7acf298df37@v.bitfabric.cam:2083?alpn=h2%2Chttp%2F1.1&fp=chrome&security=tls&sni=v.bitfabric.cam&type=tcp#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
+trojan://5GLNLmNZFM@159.194.246.98:2053?security=tls&sni=159.194.246.98&alpn=h2&fp=ios#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B1
+trojan://5GLNLmNZFM@159.194.246.98:2053?type=tcp&headerType=none&security=tls&encryption=none#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B1
+trojan://5GLNLmNZFM@159.194.246.98:2095?security=tls&sni=159.194.246.98&alpn=h2&fp=ios#hamedp71%3A%3A%F0%9F%87%AC%F0%9F%87%A7
+trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?sni=v.bitfabric.cam&type=tcp&alpn=h2%2Chttp%2F1.1&fp=firefox#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
+trojan://7b3109586b86483e3cfbe7acf298df37@v.bitfabric.cam:2083?sni=v.bitfabric.cam&type=tcp&alpn=h2%2Chttp%2F1.1&fp=chrome#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
