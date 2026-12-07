@@ -2,6 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKVTJxMTZWYnplUHNkYXNaRWJQWFdU@194.87.41.228:443#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
 vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@188.132.174.237:44309?security=none&type=tcp#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
 vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@188.132.174.237:55164?encryption=none&security=none&type=tcp#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7

@@ -2,18 +2,17 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@8.6.112.86:8080?type=ws&host=free.nadun.store&path=/#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.37.228:8080?type=ws&host=free.nadun.store&path=/#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@8.6.112.86:8080?encryption=none&type=ws&host=free.nadun.store&fp=chrome&allowInsecure=1#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.13.31:8080?encryption=none&host=free.nadun.store&path=%2F&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.12.31:8080?encryption=none&type=ws&host=free.nadun.store&fp=chrome&allowInsecure=1#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.17.21.111:8080?host=free.nadun.store&path=%2F&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.37.228:8080?type=ws&host=free.nadun.store&path=/#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.16.80.73:8080?fp=chrome&host=free.nadun.store&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@170.114.45.239:8080?fp=chrome&host=free.nadun.store&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.32.47:8080?encryption=none&host=free.nadun.store&path=/&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@170.114.45.239:8080?fp=chrome&host=free.nadun.store&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@support.zoom.us:8080?host=free.nadun.store&path=%2F&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.13.54:8080?encryption=none&type=ws&host=free.nadun.store&fp=chrome&allowInsecure=1#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.30.133:8080?host=free.nadun.store&path=/&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.13.54:8080?encryption=none&type=ws&host=free.nadun.store&fp=chrome&allowInsecure=1#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.21.69:8080?encryption=none&host=free.nadun.store&path=/&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.20.5.134:8080?encryption=none&type=ws&host=free.nadun.store&fp=chrome&allowInsecure=1#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@185.193.30.94:8080?host=free.nadun.store&path=%2F&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
@@ -27,9 +26,3 @@ vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.20.6.134:8080?encryption=none&t
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@188.114.99.0:8080?encryption=none&host=free.nadun.store&path=/&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@170.114.46.6:8080?host=free.nadun.store&path=%2F&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@188.114.98.0:8080?encryption=none&type=ws&host=free.nadun.store&fp=chrome&allowInsecure=1#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@8.6.112.4:8080?host=free.nadun.store&path=%2F&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@172.64.146.66:8080?fp=unsafe&host=free.nadun.store&path=%2F&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.33.45:8080?host=free.nadun.store&path=%2F&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@172.64.155.209:8080?host=free.nadun.store&path=%2F&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.16.148.244:8080?host=free.nadun.store&path=%2F&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@172.64.150.28:8080?host=free.nadun.store&path=%2F&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
