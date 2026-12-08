@@ -2,4 +2,8 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@91.217.206.61:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM&security=reality&sid=e956f10dc81ca4e0&sni=no2.starmy.store&type=tcp#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B4
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@no2.starmy.store:443?security=reality&type=tcp&packetEncoding=xudp&sni=no2.starmy.store&fp=chrome&flow=xtls-rprx-vision&sid=e956f10dc81ca4e0&pbk=dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B4
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@185.181.61.35:8443?security=reality&encryption=none&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=no1.nfnpx.online&sid=80658c8c412c90a1#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B4
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@no2.starmy.store:443?security=reality&type=tcp&sni=no2.starmy.store&fp=chrome&flow=xtls-rprx-vision&sid=e956f10dc81ca4e0&pbk=dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B4
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@91.217.206.61:443?security=reality&type=tcp&sni=no2.starmy.store&fp=chrome&flow=xtls-rprx-vision&sid=e956f10dc81ca4e0&pbk=dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM&encryption=none#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B4
