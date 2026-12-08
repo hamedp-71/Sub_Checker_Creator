@@ -3,3 +3,4 @@
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
 vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?mode=auto&security=none&encryption=none&type=xhttp#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%BE
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@by1.nfnpx.online:443?security=reality&encryption=none&pbk=jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8&headerType=&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=by1.nfnpx.online&sid=9169314a19131b2f#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%BE

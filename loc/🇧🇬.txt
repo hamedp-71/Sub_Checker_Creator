@@ -2,8 +2,7 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
+vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?security=reality&type=tcp&packetEncoding=xudp&sni=gateway.icloud.com&fp=chrome&flow=xtls-rprx-vision&sid=77bb0d07bddbc832&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%AC
 vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@194.147.88.91:20116?encryption=none&flow=xtls-rprx-vision&security=reality&sni=betmenvpn.store&fp=chrome&pbk=vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA&sid=c8ac2d3510a3907b&type=tcp&headerType=none#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%AC
 vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.43.28:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA&security=reality&sid=c8ac2d3510a3907b&sni=betmenvpn.store&type=tcp#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%AC
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@mirror.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=mirror.plumstatic.com&fp=chrome#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%AC
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@assets2.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=assets2.plumstatic.com&fp=chrome#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%AC
 vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?flow=xtls-rprx-vision&fp=chrome&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&security=reality&sid=77bb0d07bddbc832&sni=gateway.icloud.com&type=tcp#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%AC
