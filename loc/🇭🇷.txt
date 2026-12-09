@@ -2,7 +2,8 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?sni=pages-q2dd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B7
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?sni=cloud-3ijg.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B7
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?sni=shop-2pbd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B7
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?sni=pages-q2dd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B7
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?alpn=h2&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=cloud-3ijg.sagereef.org&type=grpc#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B7
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?encryption=none&type=grpc&serviceName=mobile.api.Event&security=tls&alpn=h2&fp=firefox&sni=pages-q2dd.sagereef.org#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B7
