@@ -2,6 +2,6 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&sni=aisplay.ais.co.th&type=ws#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%AD
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?path=/zaya&security=none&encryption=none&host=d18hybc8il36ui.cloudfront.net&type=ws#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%AD
+vless://fdc365c0-74bf-4b7e-960c-21f5975127be@aisplay.ais.co.th:80?host=d3saayob5cvi7l.cloudfront.net&path=%2Fatm&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%AD
 vless://75af387f-99c5-47a8-9f1b-1eb9703a5707@aisplay.ais.co.th:80?host=d3ovxdam53bl8f.cloudfront.net&path=%2Fpro&security=none&sni=aisplay.ais.co.th&type=ws#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%AD
-vless://fdc365c0-74bf-4b7e-960c-21f5975127be@aisplay.ais.co.th:80?host=d3saayob5cvi7l.cloudfront.net&path=%2Fatm&security=none&sni=aisplay.ais.co.th&type=ws#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%AD
