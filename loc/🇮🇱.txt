@@ -1,0 +1,12 @@
+//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
+//profile-update-interval: 1
+//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
+
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?&security=reality&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c&fp=chrome&sni=8d3887t.nl25.h1clayd.shop&type=tcp&headerType=none&host=8d3887t.nl25.h1clayd.shop&path=/#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B1
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?&security=reality&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c&fp=firefox&sni=8d3887t.nl25.h1clayd.shop&type=tcp&headerType=none&host=8d3887t.nl25.h1clayd.shop&path=%2F#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B1
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?encryption=none&fp=&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&security=reality&sid=3c32e1d148f1b29c&sni=8d3887t.nl25.h1clayd.shop&type=tcp#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B1
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?encryption=none&security=reality&sni=8d3887t.nl25.h1clayd.shop&fp=firefox&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c&type=tcp&headerType=none#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B1
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?security=reality&type=tcp&packetEncoding=xudp&sni=8d3887t.nl25.h1clayd.shop&fp=chrome&sid=3c32e1d148f1b29c&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&encryption=none#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B1
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?security=reality&encryption=none&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&headerType=none&type=tcp&sni=8d3887t.nl25.h1clayd.shop&sid=3c32e1d148f1b29c#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B1
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?security=reality&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c&fp=firefox&sni=8d3887t.nl25.h1clayd.shop&type=tcp&headerType=none&host=8d3887t.nl25.h1clayd.shop&path=%2F#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B1
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@196.242.10.27:443?security=reality&encryption=none&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&headerType=none&type=tcp&sni=8d3887t.nl25.h1clayd.shop&sid=3c32e1d148f1b29c#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B1

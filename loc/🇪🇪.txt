@@ -1,9 +1,0 @@
-//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
-//profile-update-interval: 1
-//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
-
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?encryption=none&flow=xtls-rprx-vision&fp=edge&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#hamedp71%3A%3A%F0%9F%87%AA%F0%9F%87%AA
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.237:8443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#hamedp71%3A%3A%F0%9F%87%AA%F0%9F%87%AA
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.230:8443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#hamedp71%3A%3A%F0%9F%87%AA%F0%9F%87%AA
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk&allowInsecure=0&type=tcp&headerType=none&encryption=none&fp=chrome&security=tls&insecure=0#hamedp71%3A%3A%F0%9F%87%AA%F0%9F%87%AA
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#hamedp71%3A%3A%F0%9F%87%AA%F0%9F%87%AA

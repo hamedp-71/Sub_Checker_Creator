@@ -2,4 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=feeds-k8uw.sagereef.org&type=grpc#hamedp71%3A%3A%F0%9F%87%B2%F0%9F%87%A9
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?encryption=none&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=feeds-k8uw.sagereef.org&type=grpc#hamedp71%3A%3A%F0%9F%87%B2%F0%9F%87%A9
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443/?type=grpc&encryption=none&flow=&serviceName=mobile.api.Event&security=tls&sni=feeds-k8uw.sagereef.org&fp=chrome#hamedp71%3A%3A%F0%9F%87%B2%F0%9F%87%A9
