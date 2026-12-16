@@ -1,82 +1,61 @@
-
-name: ch
+name: Sub Checker Creator
 
 on:
-  push:
-    branches:
-      - main
   workflow_dispatch:
   schedule:
-    - cron: '0 */8 * * *'
+    - cron: '0 */7 * * *'
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: true
 
 permissions:
   contents: write
 
 jobs:
-  deploy:
+  build-and-commit:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout code
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-
-      - name: Configure Git Credentials
-        run: |
-          git config user.name github-actions[bot]
-          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-      # - name: Move and Rename Binaries for Compatibility
-      #   run: |
-      #     echo "Restructuring directories for compatibility..."
-      #     mkdir -p vendor
-          
-      #     # Move xray executable to the correct location and name
-      #     mv xray/xray vendor/xray_linux
-          
-      #     # Move hysteria executable to the correct location and name
-      #     mv hy2/hysteria vendor/hysteria_linux
-          
-      #     echo "Successfully moved and renamed binaries. Final structure of 'vendor' directory:"
-      #     ls -l vendor
-      # - name: Set Execute Permissions
-      #   run: |
-      #     chmod +x vendor/xray_linux
-      #     chmod +x vendor/hysteria_linux
-      #     echo "Execute permissions set on binaries."
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
 
-      - name: Set weekly cache key
-        run: echo "cache_id=$(date --utc '+%V')" >> $GITHUB_ENV
+          python-version: '3.13'
 
-      - name: Cache dependencies
-        uses: actions/cache@v4
-        with:
-          key: pip-cache-${{ runner.os }}-${{ steps.setup-python.outputs.python-version }}-${{ hashFiles('**/requirements.txt') }}-${{ env.cache_id }} # کلید بهتر برای کش
-          path: ~/.cache/pip
-          restore-keys: |
-            pip-cache-${{ runner.os }}-${{ steps.setup-python.outputs.python-version }}-
+      - name: Install Python dependencies
+        run: pip install requests psutil retrying PyYaml
 
-      - name: Install dependencies
-        run: pip install -r requirements.txt
-        # run: pip install -r requirements.txt
+      - name: Clean up old results before run
+        run: |
+          rm -f final.txt final_b64.txt vless*.txt vmess*.txt trojan*.txt ss*.txt hy2*.txt wireguard*.txt socks*.txt tuic*.txt ssr*.txt
+          rm -rf loc/
 
+      - name: Set execute permissions for binaries
+        run: |
+          chmod +x xray/xray
+          chmod +x hy2/hysteria
 
-      - name: Run checker script
+      - name: Run the checker script
         run: python cl.py
 
-      - name: Commit and Push changes
+      - name: Commit and Push new results
         run: |
-          FILE1="final.txt"
-
-          if [[ -n $(git status --porcelain $FILE1) ]]; then
-            echo "Changes detected in $FILE1. Committing..."
-
-            git add $FILE1
-
-            git commit -m "chore: Update results ($FILE1) [skip ci]"
-            git push origin HEAD:main
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          
+          # راه حل نهایی: همه تغییرات را اضافه کن...
+          git add .
+          # ... سپس پوشه گردش کار را از لیست تغییرات حذف کن تا خطای دسترسی رخ ندهد
+          git reset -- .github/
+          
+          if ! git diff --staged --quiet; then
+            echo "Changes detected. Committing and pushing..."
+            git commit -m "chore: Update subscription results [skip ci]"
+            # با استفاده از --force، نتایج جدید همیشه بازنویسی می‌شوند و از تداخل جلوگیری می‌شود
+            git push --force
           else
-            echo "No changes detected in $FILE1. Nothing to commit."
+            echo "No changes detected to commit."
           fi
