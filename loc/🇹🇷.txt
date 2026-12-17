@@ -2,7 +2,4 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpieGF0RnYwV1ZXNTlIZ0RuWjJpSkdNSGRYYXd6VC1GSA==@tr.subscriptionservice.ir:2089#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
-vless://45e66283-51ea-4184-8104-bef27b73b989@188.132.174.106:443?security=reality&encryption=none&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=6eceedt.tr2.safetunn.shop&sid=35743ad235e9b7aa#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
-vless://45e66283-51ea-4184-8104-bef27b73b989@6eceedt.tr2.safetunn.shop:443?security=reality&encryption=none&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=6eceedt.tr2.safetunn.shop&sid=35743ad235e9b7aa#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
-vless://45e66283-51ea-4184-8104-bef27b73b989@38.17.64.196:443?security=reality&encryption=none&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=6eceedt.tr2.safetunn.shop&sid=35743ad235e9b7aa#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
+ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206RTVXKzBzaXhCSXNjdklZOW5wL2Jwdz09OmNDSkNZNFc2K3VLckZBWTlvdjkyV3c9PQ==@185.93.68.214:2053#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
