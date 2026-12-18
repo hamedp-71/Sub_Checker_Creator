@@ -2,9 +2,4 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://6289c848-d920-4fc2-a965-756a988d1cf4@e9da12g.de24.hopnode.icu:443?type=grpc&security=reality&fp=firefox&pbk=rWhoozTOrxh6ZoODyHHtKEaCWPUP3snfynZp5P62nnk&sid=99e0099df39b25cc&sni=e9da12g.de24.hopnode.icu&serviceName=2eab25483a33#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
-vless://6289c848-d920-4fc2-a965-756a988d1cf4@a13924t.de24.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=lvc69X0urp7tW9BnORBQpzYoQ5-xkjkUOVu3Eq7tUQM&sid=2eb11e9d739cf7af&sni=a13924t.de24.hopnode.icu#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206RTVXKzBzaXhCSXNjdklZOW5wL2Jwdz09OmNDSkNZNFc2K3VLckZBWTlvdjkyV3c9PQ==@185.93.68.214:2053#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
-vless://45e66283-51ea-4184-8104-bef27b73b989@38.17.64.196:443?security=reality&encryption=none&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=6eceedt.tr2.safetunn.shop&sid=35743ad235e9b7aa#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
-vless://45e66283-51ea-4184-8104-bef27b73b989@6eceedt.tr2.safetunn.shop:443?security=reality&encryption=none&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=6eceedt.tr2.safetunn.shop&sid=35743ad235e9b7aa#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
-vless://45e66283-51ea-4184-8104-bef27b73b989@188.132.174.106:443?security=reality&encryption=none&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=6eceedt.tr2.safetunn.shop&sid=35743ad235e9b7aa#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
+vless://45e66283-51ea-4184-8104-bef27b73b989@79.182.72.146:443?security=reality&encryption=none&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&host=6eceedt.tr2.safetunn.shop&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=6eceedt.tr2.safetunn.shop&sid=35743ad235e9b7aa#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
