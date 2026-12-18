@@ -2,4 +2,4 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@77.72.85.20:443?security=tls&sni=ee22.tcpdoor.net&fp=firefox&type=ws&host=ee22.tcpdoor.net&path=%2Fws#hamedp71%3A%3A%F0%9F%87%AA%F0%9F%87%AA
+vless://55bd4521-3f45-4749-9855-6f37d0140984@196.242.3.52:443?security=reality&encryption=none&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=da1c91t.es2.hopnode.icu&sid=495b02e4ce9bacd3#hamedp71%3A%3A%F0%9F%87%AA%F0%9F%87%AA
