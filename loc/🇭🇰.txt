@@ -2,7 +2,11 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443/?insecure=1&sni=202.146.222.29#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.44.9:19999#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3b0hzTkQ4Z1Jub25va3lydzlHME5qZk92bWQ1SVdwc0VaWldLZkhZMmpN@38.207.142.92:3443#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
+ss://YWVzLTI1Ni1nY206RGRKcWpHQVE4UVp6Z1NPbjRyVS9LRzN6c05tK1NWckRFM3dNV3hWbEh0OD0=@47.242.116.137:10612#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.154.98.199:18888#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
 trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
 trojan://UX82473651@185.14.47.138:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=peaceful-lamprey.otter826.click#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.247.44.7:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0

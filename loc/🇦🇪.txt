@@ -2,6 +2,9 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
+vless://33bee56c-5708-417d-8f4a-2c132601a033@18.66.102.11:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=d1qgbph83a8fw2.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d1qgbph83a8fw2.cloudfront.net#hamedp71%3A%3A%F0%9F%87%A6%F0%9F%87%AA
+vless://33bee56c-5708-417d-8f4a-2c132601a033@18.66.102.11:443?type=ws&security=tls&fp=chrome&sni=d1qgbph83a8fw2.cloudfront.net&host=d1qgbph83a8fw2.cloudfront.net#hamedp71%3A%3A%F0%9F%87%A6%F0%9F%87%AA
 vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?security=none&type=ws&path=%2F&host=uae.unixzone.us&sni=uae.unixzone.us#hamedp71%3A%3A%F0%9F%87%A6%F0%9F%87%AA
 vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#hamedp71%3A%3A%F0%9F%87%A6%F0%9F%87%AA
+vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?security=none&type=ws&path=%2F&host=uae.unixzone.us#hamedp71%3A%3A%F0%9F%87%A6%F0%9F%87%AA
 vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?security=none&type=ws&path=%2F&host=uae.unixzone.us&sni=uae.unixzone.us#hamedp71%3A%3A%F0%9F%87%A6%F0%9F%87%AA
