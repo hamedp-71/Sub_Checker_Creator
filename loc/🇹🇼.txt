@@ -3,4 +3,12 @@
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?sni=off&path=%2f&allow_insecure=1#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?sni=https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3&path=%2f&allow_insecure=1#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?sni=speedtest.tinkoff.ru&path=%2f&allow_insecure=1#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=127.0.0.1#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443/?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
+trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@1.165.9.27:443?security=tls&sni=zephyr-tw2.bpca2026.top&type=ws&host=zephyr-tw2.bpca2026.top&path=%2Fimages#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
+trojan://6327b57c-699b-408f-ae67-e5bcca6a29d2@zephyr-tw2.bpca2026.top:443?security=tls&sni=zephyr-tw2.bpca2026.top&type=ws&path=%2Fimages&host=zephyr-tw2.bpca2026.top&allowInsecure=1#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
+trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@zephyr-tw2.bpca2026.top:443?sni=zephyr-tw2.bpca2026.top&allowInsecure=1&type=ws&path=%2Fimages&fp=chrome#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
+trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@1.165.9.27:443?sni=zephyr-tw2.bpca2026.top&type=ws&path=%2Fimages&fp=chrome#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
+trojan://6327b57c-699b-408f-ae67-e5bcca6a29d2@zephyr-tw2.bpca2026.top:443?sni=zephyr-tw2.bpca2026.top&allowInsecure=1&type=ws&path=%2Fimages&fp=chrome#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
