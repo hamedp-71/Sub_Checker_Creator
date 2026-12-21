@@ -2,4 +2,4 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@207.210.103.18:19999#hamedp71%3A%3A%F0%9F%87%A8%F0%9F%87%B1
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.30.133:8080?fp=chrome&host=free.nadun.store&path=%2F&security=none&type=ws#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B0
