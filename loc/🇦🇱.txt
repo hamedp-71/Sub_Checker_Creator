@@ -1,5 +1,0 @@
-//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
-//profile-update-interval: 1
-//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
-
-vless://7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30@714b03401f10.salzivo.ir:443?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=developers.cloudflare.com&fp=chrome&pbk=8s16vF0bPYQ4ckXbr0OlKCxFFCORbim7vhWgq2sSmWg&sid=043f64fd27f38c59&spx=/ddd4367b0e96617#hamedp71%3A%3A%F0%9F%87%A6%F0%9F%87%B1
