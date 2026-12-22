@@ -3,8 +3,3 @@
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@168.222.66.9:19999#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@leviko-tr1857.shopingggg.ir:19999#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@168.222.66.18:19999#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpIOXZXN29MOFVUZXZxb0V2QVpEZl9pTWhEWTlRc2xlQQ==@206.1.96.242:4050#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
-vless://4daa93ef-a99d-4965-af8c-adaa39602390@trn19.mobileemdad.top:443?flow=xtls-rprx-vision&fp=chrome&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&security=reality&sid=e8f4426268c05621&sni=delivery.mp.microsoft.com#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
-vless://45e66283-51ea-4184-8104-bef27b73b989@188.132.174.106:443?security=reality&encryption=none&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=6eceedt.tr2.safetunn.shop&sid=35743ad235e9b7aa#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
