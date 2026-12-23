@@ -3,4 +3,3 @@
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.35.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%BA
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.35.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%BA
