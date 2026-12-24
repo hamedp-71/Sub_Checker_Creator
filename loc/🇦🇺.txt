@@ -2,6 +2,6 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.9:19999#hamedp71%3A%3A%F0%9F%87%A6%F0%9F%87%BA
+trojan://UX82473651@glad-mallard.otter826.click:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=glad-mallard.otter826.click#hamedp71%3A%3A%F0%9F%87%A6%F0%9F%87%BA
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.49.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#hamedp71%3A%3A%F0%9F%87%A6%F0%9F%87%BA
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.49.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#hamedp71%3A%3A%F0%9F%87%A6%F0%9F%87%BA
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@155.117.215.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#hamedp71%3A%3A%F0%9F%87%A6%F0%9F%87%BA

@@ -1,0 +1,5 @@
+//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
+//profile-update-interval: 1
+//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
+
+vless://507138da-7e9c-45e5-b72c-2afacab290a5@194.102.105.69:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=md01.importmsk.org&fp=firefox&security=reality&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&sid=#hamedp71%3A%3A%F0%9F%87%B2%F0%9F%87%A9
