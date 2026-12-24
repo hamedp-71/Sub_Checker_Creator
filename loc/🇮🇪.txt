@@ -2,4 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.245.149.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%AA
+vless://8fc5c745-cc94-42f1-b162-9e8c58701ec7@99.80.253.204:443?security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag&sni=aws59-8a46.ir-learn.com&fp=chrome#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%AA
+vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@aws32-6220.ir-learn.com:443?security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol&alpn=http%2F1.1&sni=aws32-6220.ir-learn.com&fp=chrome&encryption=none#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%AA
