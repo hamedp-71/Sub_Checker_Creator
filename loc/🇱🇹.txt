@@ -4,3 +4,4 @@
 
 vless://de84ebc1-b565-4036-8bdd-5e6e3612a516@93.115.24.245:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=lt.caminoso.com&fp=firefox&security=reality&pbk=jz3Op12vkRb1rBSiTh3Qn8MA2gnTJRZRYGBfd6dL4jE&sid=#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B9
 vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@84.32.215.27:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=lt.bvps.cloud&fp=firefox&security=reality&pbk=U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ&sid=8cb4b6e9719e#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B9
+vless://72bbc413-5e5a-4ccc-900e-6be220b0de03@app.streamru19.net:443?sni=app.streamru19.net&flow=xtls-rprx-vision&fp=firefox&security=tls#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B9
