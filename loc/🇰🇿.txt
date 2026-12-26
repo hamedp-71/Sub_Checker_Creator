@@ -2,4 +2,6 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=kz1.yndx-game.com#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%BF
+vless://2a33b816-991a-4a10-8dd4-d570758dc484@2.27.130.64:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0&sid=86b80f1e713a33ad&sni=kz.pink-service.ru#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%BF
+vless://4c018719-1e11-4611-85e2-be014c49c0e1@94.183.203.83:28444?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&pbk=BDpZhErZ7BIBKFvDtTkDeSt8WeIlNPWdN2Z5V8xlpEU&sid=373928dc545b3236&fp=firefox&type=tcp#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%BF
+vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=/vless/&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%BF

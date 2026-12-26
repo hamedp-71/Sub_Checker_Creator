@@ -1,5 +1,0 @@
-//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
-//profile-update-interval: 1
-//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
-
-vless://32c77d10-bb4e-4603-a90d-bda9338b7c0e@sub.prekey.ru:443?type=ws&security=tls&sni=sub.prekey.ru&host=sub.prekey.ru&path=%2Fprekey-connect&encryption=none&allowInsecure=0&insecure=0&fp=ios#hamedp71%3A%3A%F0%9F%87%B7%F0%9F%87%BA

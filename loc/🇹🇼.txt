@@ -1,6 +1,0 @@
-//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
-//profile-update-interval: 1
-//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
-
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.46.158:443?type=ws&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&host=xx.jimobenpao.com&path=%2F#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.45.170:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F&insecure=0#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC

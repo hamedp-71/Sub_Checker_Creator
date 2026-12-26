@@ -2,5 +2,7 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.22.99.9:19999#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%AC
+vless://ea536de8-b654-44f4-b5f4-64f21d4c74a4@217.12.210.29:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=J9jGr8C3jYAzAhv1gdV_W5TVwgSKvIJxJYhzNqG4c0I&security=reality&sid=7c6ddbd9d5a814ad&sni=www.cloudflare.com&type=tcp#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%AC
+vless://ea536de8-b654-44f4-b5f4-64f21d4c74a4@217.12.210.29:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&security=reality&pbk=J9jGr8C3jYAzAhv1gdV_W5TVwgSKvIJxJYhzNqG4c0I&sid=7c6ddbd9d5a814ad#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%AC
+vless://729fb096-fbee-11f1-8229-2b51a9fc0fbf@195.123.227.30:4443?flow=xtls-rprx-vision&fp=chrome&pbk=RUEbF1_5M5q5FOruXFAS30LXXsVYijYCrZnvLksTRyo&security=reality&sid=c12684306c7cd4ec&sni=www.chatgpt.com#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%AC
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.22.99.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%AC
