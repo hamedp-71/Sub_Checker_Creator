@@ -1,8 +1,0 @@
-//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
-//profile-update-interval: 1
-//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
-
-vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@84.32.215.27:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=lt.bvps.cloud&fp=firefox&security=reality&pbk=U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ&sid=8cb4b6e9719e#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B9
-vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@84.32.209.15:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ&security=reality&sid=8cb4b6e9719e&sni=lt.bvps.cloud&type=tcp#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B9
-vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@84.32.215.27:443?security=reality&type=tcp&packetEncoding=none&sni=lt.bvps.cloud&fp=firefox&flow=xtls-rprx-vision&sid=8cb4b6e9719e&pbk=U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B9
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@84.75.64.61:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&headerType=&fp=chrome&type=tcp&sni=bdc5a0t.lt3.h1clayd.click&sid=0b7a02ad3ef5b4e3#hamedp71%3A%3A%F0%9F%87%B1%F0%9F%87%B9

@@ -2,5 +2,10 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@217.217.207.9:19999#hamedp71%3A%3A%F0%9F%87%BF%F0%9F%87%A6
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@217.217.207.18:19999#hamedp71%3A%3A%F0%9F%87%BF%F0%9F%87%A6
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#hamedp71%3A%3A%F0%9F%87%BF%F0%9F%87%A6
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.217.207.7:52014?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&fp=firefox&type=tcp&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#hamedp71%3A%3A%F0%9F%87%BF%F0%9F%87%A6
+vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform115.golnamakcert.top:80?security=none&type=ws&path=%2Fplatform115&host=platform115.halalkhor.info#hamedp71%3A%3A%F0%9F%87%BF%F0%9F%87%A6
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@129.232.175.90:8443?security=reality&type=tcp&sni=adfstat.yandex.ru&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#hamedp71%3A%3A%F0%9F%87%BF%F0%9F%87%A6
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@102.209.116.7:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F&encryption=none#hamedp71%3A%3A%F0%9F%87%BF%F0%9F%87%A6

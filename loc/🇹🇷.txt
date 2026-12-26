@@ -3,5 +3,5 @@
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@168.222.66.9:19999#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
-vless://b538377e-c372-414d-bd02-becfed21852f@162.159.249.219:443?path=/trn7TJz&security=tls&encryption=none&insecure=0&host=shazam.wbciran.com&fp=chrome&type=ws&allowInsecure=0&sni=shazam.wbciran.com#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@168.222.66.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
+vless://b538377e-c372-414d-bd02-becfed21852f@188.114.99.0:443?type=ws&security=tls&sni=shazam.wbciran.com&fp=chrome&alpn=http%2F1.1&host=shazam.wbciran.com&path=%2Ftrn7TJz#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@168.222.66.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%B7

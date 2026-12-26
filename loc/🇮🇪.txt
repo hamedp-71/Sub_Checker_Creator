@@ -2,5 +2,9 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@aws23-5f99.ir-learn.com:443?security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&alpn=http%2F1.1&sni=aws23-5f99.ir-learn.com&fp=chrome#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%AA
-vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@aws23-5f99.ir-learn.com:443?alpn=http/1.1&fp=chrome&path=/Cpanel/Api/Logs/key%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&security=tls&sni=aws23-5f99.ir-learn.com&type=ws#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%AA
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.245.149.18:19999#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%AA
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.245.149.9:19999#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%AA
+vless://23edfcca-b804-4fbf-a284-f54ca645192c@54.77.118.105:443?security=tls&sni=aws50-3e74.ir-learn.com&alpn=http/1.1&fp=chrome&type=ws&path=/Cpanel/Api/Logs/key%3Dpk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai&packetEncoding=xudp&encryption=none#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%AA
+vless://23edfcca-b804-4fbf-a284-f54ca645192c@54.77.118.105:443?security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dpk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai&alpn=http%2F1.1&sni=aws50-3e74.ir-learn.com&fp=chrome&encryption=none#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%AA
+vless://23edfcca-b804-4fbf-a284-f54ca645192c@aws50-3e74.ir-learn.com:443?security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dpk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai&alpn=http%2F1.1&sni=aws50-3e74.ir-learn.com&fp=chrome&encryption=none#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%AA
+vless://23edfcca-b804-4fbf-a284-f54ca645192c@aws50-3e74.ir-learn.com:443?path=/Cpanel/Api/Logs/key=pk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws50-3e74.ir-learn.com#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%AA
