@@ -3,4 +3,8 @@
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
 vless://2a33b816-991a-4a10-8dd4-d570758dc484@2.27.130.64:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0&sid=86b80f1e713a33ad&sni=kz.pink-service.ru#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%BF
-vless://2a33b816-991a-4a10-8dd4-d570758dc484@2.27.130.64:443?security=reality&encryption=none&pbk=2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=kz.pink-service.ru&sid=86b80f1e713a33ad#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%BF
+vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=kz1.yndx-game.com&fp=chrome#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%BF
+vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=kz1.yndx-game.com#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%BF
+vless://8c5fb9ca-8089-4f8a-b932-1917b02488f5@161.104.106.226:443?flow=xtls-rprx-vision&security=reality&sni=office.zhaopn.xyz&fp=firefox&pbk=KkO9v1GnvPrIhMau4fbLOUyoEMZotKc-aMMWdEwm92A&sid=c8007283f78bbe89#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%BF
+vless://2a33b816-991a-4a10-8dd4-d570758dc484@2.27.130.64:443?security=reality&type=tcp&sni=kz.pink-service.ru&fp=firefox&flow=xtls-rprx-vision&sid=86b80f1e713a33ad&pbk=2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0&encryption=none#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%BF
+vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=/vless/&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%BF

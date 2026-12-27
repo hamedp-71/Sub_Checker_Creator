@@ -1,0 +1,12 @@
+//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
+//profile-update-interval: 1
+//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
+
+hy2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1#hamedp71%3A%3A%F0%9F%87%B3%F0%9F%87%B1
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=vk.com#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
+hy2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1&sni=bing.com#hamedp71%3A%3A%F0%9F%87%AF%F0%9F%87%B5
+hy2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.54:443?insecure=1&sni=vpn-hk-004.fastervpn.world#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=t.me#hamedp71%3A%3A%F0%9F%87%AD%F0%9F%87%B0
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=127.0.0.1#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443/?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
