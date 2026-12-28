@@ -2,4 +2,10 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.95.224.9:19999#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+vless://2e0d54b1-625f-46ec-b235-5fbe7ffa3857@2.27.255.31:443?flow=xtls-rprx-vision&security=tls&sni=dedu2027.site#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+vless://2e0d54b1-625f-46ec-b235-5fbe7ffa3857@2.27.255.31:443?security=tls&flow=xtls-rprx-vision&fp=chrome&sni=dedu2027.site#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+vless://2863984f-8c52-4ed9-a9a0-e718386b2047@eu.cosmograff.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=m.lyard.ru&pbk=x56un-2RMDIwXT8_D2qiMCyV-IZ7s-nFAf7sinOL2ko&sid=49ba45948553221f&fp=firefox#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+vless://187a5654-dea9-4637-b072-eb0580387ea6@179.253.101.151:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=tls-101-151.antiviruses.cc&fp=firefox&alpn=h2%2Chttp/1.1#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+vless://187a5654-dea9-4637-b072-eb0580387ea6@179.253.101.151:443?type=tcp&security=tls&flow=xtls-rprx-vision&fp=firefox&sni=tls-101-151.antiviruses.cc#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+vless://187a5654-dea9-4637-b072-eb0580387ea6@179.253.101.15:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=tls-101-85.antiviruses.cc&fp=firefox&alpn=h2%2Chttp/1.1#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@84.20.4.84:19999#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1

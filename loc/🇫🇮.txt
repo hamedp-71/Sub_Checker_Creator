@@ -2,7 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@107.149.35.9:19999#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@107.149.35.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://27fb8d25-a21d-4e15-98b9-63d2ca718255@65.109.185.243:443?security=reality&type=tcp&sni=yahoo.com&fp=firefox&sid=fba8&pbk=s_L52Wkdpv-5Tig23qCF0_BMrpE5BGUA2k4MKljfBg8&encryption=none#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://fc27b8cf-e2d4-4e72-a6bb-b87c73476257@65.109.219.49:443?security=reality&type=tcp&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision&sid=e0a9a29791b649a4&pbk=5jZHFhjZlqvsukF_WDvL5JRukrPOyqQb144NbPJdjV4&encryption=none#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@5da348t.fi21.h1clayd.shop:443?security=reality&sni=5da348t.fi21.h1clayd.shop&fp=chrome&pbk=YTIQithMLctGvyJ_jWKFwogPPLql_i0Sp9eD5-wlRnA&sid=25df9556b53873fd&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+vless://c5499b59-f1f5-4245-83b7-dcc057ca4971@66.151.34.234:443?security=reality&encryption=none&pbk=4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY&headerType=none&fp=chrome&type=tcp&sni=5post-gate.x5.ru&sid=92#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
