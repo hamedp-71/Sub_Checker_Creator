@@ -1,0 +1,5 @@
+//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
+//profile-update-interval: 1
+//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
+
+vless://7580c96e-6597-431b-97ae-6fd9e165c2c4@38.54.116.85:443?flow=xtls-rprx-vision&fp=chrome&pbk=MwvejApw98risDNwqhXXIR9_REWhoHaAVv9RoLr5s2w&security=reality&sid=352359a4d52e0dd0&sni=www.ubuntu.com&type=tcp#hamedp71%3A%3A%F0%9F%87%B4%F0%9F%87%B2
