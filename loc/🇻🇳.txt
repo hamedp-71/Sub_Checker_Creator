@@ -2,12 +2,11 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@171.244.3.5:19999#hamedp71%3A%3A%F0%9F%87%BB%F0%9F%87%B3
+vless://E236E279-7C1B-4A20-9AD6-DA0E067D0616@prem-n1.go-cdn.dev:34038?sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls&allowInsecure=0&insecure=0#hamedp71%3A%3A%F0%9F%87%BB%F0%9F%87%B3
+vless://E236E279-7C1B-4A20-9AD6-DA0E067D0616@prem-n1.go-cdn.dev:34038/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=prem.pythoncdn.com&packetEncoding=xudp&allowInsecure=0&insecure=0#hamedp71%3A%3A%F0%9F%87%BB%F0%9F%87%B3
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@123.31.38.177:19999#hamedp71%3A%3A%F0%9F%87%BB%F0%9F%87%B3
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@171.244.3.121:19999#hamedp71%3A%3A%F0%9F%87%BB%F0%9F%87%B3
 vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@103.163.24.22:56026?fp=chrome&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&security=reality&sid=99676967e6867063&sni=www.cloudflare.com&type=tcp#hamedp71%3A%3A%F0%9F%87%BB%F0%9F%87%B3
 vless://1f0815cc-b9e7-4511-ad27-c01c73fcbf91@146.196.67.231:443?&security=reality&flow=xtls-rprx-vision&pbk=xzoeT1M64Upr5hikGDMBSLOUDUYVt-GZjkMGb9_yNj0&sid=602f784758e1b5c1&fp=chrome&sni=www.ubuntu.com&type=tcp&headerType=none&host=www.ubuntu.com&path=%2F#hamedp71%3A%3A%F0%9F%87%BB%F0%9F%87%B3
 vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@Kir3.crackerbinam.org:56026?security=reality&encryption=none&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=99676967e6867063#hamedp71%3A%3A%F0%9F%87%BB%F0%9F%87%B3
-vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?#hamedp71%3A%3A%F0%9F%87%BB%F0%9F%87%B3
 vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@103.163.24.22:56026?security=reality&fp=firefox&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&sid=99676967e6867063&sni=www.cloudflare.com&encryption=none&type=tcp#hamedp71%3A%3A%F0%9F%87%BB%F0%9F%87%B3
-vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?security=none&type=tcp&sni=150.95.109.109#hamedp71%3A%3A%F0%9F%87%BB%F0%9F%87%B3
