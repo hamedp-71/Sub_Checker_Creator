@@ -2,14 +2,6 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://ba034b42-0ccb-4bbe-a89d-52c9e1460675@91.220.109.3:455?security=tls&sni=s4.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=android#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://841c058b-4667-43ca-9b61-d6d8cb98b8f4@201.34.151.247:455?security=tls&sni=s1.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=qq#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
 vless://fc27b8cf-e2d4-4e72-a6bb-b87c73476257@65.109.219.49:443?security=reality&type=tcp&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision&sid=e0a9a29791b649a4&pbk=5jZHFhjZlqvsukF_WDvL5JRukrPOyqQb144NbPJdjV4#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://f4826dca-0f6a-4441-9a04-ec25b016eab5@sw3.abyssguard.online:8443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=sw3.abyssguard.online#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
 vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@5da348t.fi21.h1clayd.shop:443?security=reality&sni=5da348t.fi21.h1clayd.shop&fp=firefox&pbk=YTIQithMLctGvyJ_jWKFwogPPLql_i0Sp9eD5-wlRnA&sid=25df9556b53873fd&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@107.149.35.16:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@107.149.35.7:52014?type=tcp&security=reality&sni=cloudflare.com&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&flow=xtls-rprx-vision#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
 vless://VnexVpn@s.vnexjet.ir:9443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=s.vnexjet.ir#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=www.cloudflare.com&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&sid=1b430b2d#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://c5499b59-f1f5-4245-83b7-dcc057ca4971@66.151.34.234:443?fp=chrome&pbk=4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY&security=reality&sid=92&sni=5post-gate.x5.ru&type=tcp#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@107.149.35.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%AE
