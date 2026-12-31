@@ -1,0 +1,5 @@
+//profile-title: base64:2YfZhduM2LTZhyDZgdi52KfZhCDwn5iO8J+YjvCfmI4gaGFtZWRwNzE=
+//profile-update-interval: 1
+//subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
+
+vless://a9604957-abf4-477a-8fa9-626e56b42713@149.104.109.145:443?security=reality&encryption=none&pbk=fQKnKAFfRGtJlV9bZZ7sSs_Lsy6npGuk-5tLmmOZKmo&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=a3425860ed43dd7d#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%AD

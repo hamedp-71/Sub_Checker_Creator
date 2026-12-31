@@ -2,5 +2,4 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=kz1.yndx-game.com#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%BF
 vless://be0b86c7-0784-4f34-8776-10f8410d9220@5.180.20.205:10443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=3iQcZzGuajRuGh2aR9Px1mRUQ7jQ7PU_5e_gZOaK7kY&security=reality&sid=34dcdcbf662be8f8&sni=kz1.myspeedytest.org&type=tcp#hamedp71%3A%3A%F0%9F%87%B0%F0%9F%87%BF
