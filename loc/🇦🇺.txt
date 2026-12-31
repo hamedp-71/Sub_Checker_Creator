@@ -2,5 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.9:19999#hamedp71%3A%3A%F0%9F%87%A6%F0%9F%87%BA
+hy2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?sni=www.bing.com&path=%2f&obfs=salamander&obfs-password=850a3fb1cd33a28f12d837578ae1a2e7&allow_insecure=1#hamedp71%3A%3A%F0%9F%87%A6%F0%9F%87%BA
 vless://3c778768-d511-4221-8be3-3eba45640e9e@51.161.204.242:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24&security=reality&sid=d432fe14bbdc17f6&sni=www.cloudflare.com&type=tcp#hamedp71%3A%3A%F0%9F%87%A6%F0%9F%87%BA

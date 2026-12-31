@@ -2,12 +2,11 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@103.14.27.207:19999#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%B7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.245.115.9:19999#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%B7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.245.115.18:19999#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%B7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@103.14.27.29:19999#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%B7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@103.14.27.111:19999#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%B7
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@103.88.232.253:19999#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%B7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@103.14.27.77:19999#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%B7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@103.88.233.156:19999#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%B7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@103.14.27.185:19999#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%B7
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@103.14.27.111:19999#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%B7
+vless://93cd0a98-d0f4-4d4b-87af-e026bdf3d131@151.243.137.69:443?security=reality&type=tcp&packetEncoding=none&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision&sid=6e2db02bd362b772&pbk=N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%B7
+vless://0a769f28-2789-49bf-97ce-e7d6bb736577@140.99.164.184:443?security=reality&flow=xtls-rprx-vision&pbk=4EvWElXORymcSnAccMgLPWP3NJBhR9DQpTi3bfsUSk8&sid=d99d912db48510d1&fp=chrome&sni=www.ubuntu.com&type=tcp&headerType=none&host=www.ubuntu.com&path=/#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%B7
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.34:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%B7
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.52:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%B7
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.245.115.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%B7
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.43:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%B7
