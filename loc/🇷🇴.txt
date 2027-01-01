@@ -2,10 +2,10 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@82.148.239.211:443?security=tls&sni=de10-ru.node.aleque-cdn.net&alpn=h2%2Chttp%2F1.1&fp=firefox&type=ws&host=de10-ru.node.aleque-cdn.net&path=%2Fentry%2Faleque%2Fde10&encryption=none#hamedp71%3A%3A%F0%9F%87%B7%F0%9F%87%B4
-vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@82.148.239.211:443?type=ws&security=tls&path=/entry/aleque/de10&sni=de10-ru.node.aleque-cdn.net&fp=firefox#hamedp71%3A%3A%F0%9F%87%B7%F0%9F%87%B4
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.130.9:19999#hamedp71%3A%3A%F0%9F%87%B7%F0%9F%87%B4
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTcyLjExMS4xMzAuOToxOTk5OQ==#hamedp71%3A%3A%F0%9F%87%B7%F0%9F%87%B4
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTQ5LjEwMi4yMzkuMTk1OjE5OTk5#hamedp71%3A%3A%F0%9F%87%B7%F0%9F%87%B4
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.102.239.195:19999#hamedp71%3A%3A%F0%9F%87%B7%F0%9F%87%B4
 vless://e9c74198-8649-48c3-af41-6b9463d2f8c9@85.90.196.146:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI&security=reality&sid=01312a10bde874ca&sni=www.ubuntu.com&type=tcp#hamedp71%3A%3A%F0%9F%87%B7%F0%9F%87%B4
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.111.130.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#hamedp71%3A%3A%F0%9F%87%B7%F0%9F%87%B4
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.111.130.7:52014?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#hamedp71%3A%3A%F0%9F%87%B7%F0%9F%87%B4
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@82.41.119.31:8443?security=tls&sni=cdn-static.aleque-cdn.net&alpn=http%2F1.1&fp=firefox&type=ws&host=cdn-static.aleque-cdn.net&path=%2Fentry%2Faleque%2Fxzone#hamedp71%3A%3A%F0%9F%87%B7%F0%9F%87%B4
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@82.41.119.42:8443?alpn=http/1.1&encryption=none&fp=firefox&host=cdn-static.aleque-cdn.net&path=/entry/aleque/xzone&security=tls&sni=cdn-static.aleque-cdn.net&type=ws#hamedp71%3A%3A%F0%9F%87%B7%F0%9F%87%B4
