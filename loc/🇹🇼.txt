@@ -2,8 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://027a77be-3507-48c5-bf61-ff4c38cdb5e0@35.229.169.241:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.intel.com&allowInsecure=1&fp=chrome&security=reality&pbk=x0wk_mbiSjWea0E9WVxjIsr7N6EJeC08GQx7mL29JEE&sid=4f7bc5f8990f34c1&packetEncoding=xudp#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
-vless://6fd67056-b936-4e7c-bf43-fc4b69c965d8@1.165.0.22:443?security=reality&type=tcp&sni=fastcdn.hoyoverse.com&fp=ios&flow=xtls-rprx-vision&sid=586d97f1697041&pbk=zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg&encryption=none#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
-vless://1e95ba10-cae4-4ecc-b8c9-f170fb71e401@130.94.36.68:443?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.ubuntu.com&fp=chrome&security=reality&pbk=G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs&sid=5d8f27f6f68c50ed#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
-vless://7dc278be-437f-4688-8a7b-09a487f13a54@b6d31f8a209c-4175-43e9-a2c8-9f601d73be54.2745918063.top:443?flow=xtls-rprx-vision&fp=edge&pbk=rBFyJq1DxoyB3fpe3CKhmqxbtd6ZxXL10MwAk1_AmDk&security=reality&sid=afefc2e3&sni=www.blender.org#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
-vless://6fd67056-b936-4e7c-bf43-fc4b69c965d8@ercefigyhlynzpzaax.ffssslsonline.buzz:443?security=reality&type=tcp&sni=fastcdn.hoyoverse.com&fp=ios&flow=xtls-rprx-vision&sid=586d97f1697041&pbk=zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg&encryption=none#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
+vless://e3c64d9b-ae65-4c95-b262-0821b77d0b69@35.236.181.93:443?security=reality&flow=xtls-rprx-vision&pbk=uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U&sid=af7c64&fp=chrome&sni=www.apple.com&type=tcp&headerType=none&host=www.apple.com&path=/#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC
+vless://1e95ba10-cae4-4ecc-b8c9-f170fb71e401@130.94.36.68:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.ubuntu.com&fp=chrome&security=reality&pbk=G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs&sid=5d8f27f6f68c50ed#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%BC

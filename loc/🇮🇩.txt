@@ -2,6 +2,4 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://41a279e7-7547-452e-9d45-fc9ab2756a12@3.168.50.167:443?type=httpupgrade&security=tls&fp=chrome&sni=d1jcauqygny66c.cloudfront.net&path=/upvless&host=d1jcauqygny66c.cloudfront.net#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%A9
 hy2://b652305a-0c63-4527-8cb3-0ea582076124@172.235.244.154:2443?sni=ja.freeguard.org&path=%2f#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%A9
-vless://ca89d559-5459-4bce-8ace-dd46bc72c7e7@103.77.106.197:443?&security=reality&flow=xtls-rprx-vision&pbk=mm8q031wZVhxgpgIGS7L59xgaTo6iaqWvUv6MbAx3RE&sid=d89f9c220834f97d&fp=chrome&sni=www.ubuntu.com&type=tcp&headerType=none&host=www.ubuntu.com&path=%2F#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%A9

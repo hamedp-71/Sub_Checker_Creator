@@ -2,4 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
+vless://02889acc-ec94-4529-bb57-1ea9c0c82d92@130.94.120.81:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w&sid=bab903504066c4ca#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%A6
 vless://418e46e0-288d-46d2-9d81-fcc8474ab52c@130.94.57.31:443?security=reality&encryption=none&pbk=c3LqBd6Y42puabvL9Q3IPxGSwhxUke-Mmn9VqlN3ZSc&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=e268aaad66c7383e#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%A6

@@ -3,6 +3,4 @@
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
 vless://0fcaa241-ef61-41a2-89b8-55e8e668ead8@217.217.250.170:443?security=reality&type=tcp&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision&sid=79ce32eef8138ae8&pbk=wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
-vless://3c523f54-704e-42b8-84e6-3bc23c1158d4@194.61.31.126:2053?encryption=none&pbk=5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI&sid=83877c9bc8b1934e&security=reality&type=tcp&sni=www.apple.com&fp=chrome#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
-vless://57baed4d-3d0b-450a-b146-593b7de22b72@103.227.210.196:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&headerType=none&pbk=sceGdYet7DJfauprVc8r8Rhj-9HLyajPEKi-OW6UmAs&security=reality&sid=8a3e55808583dedd&sni=www.ubuntu.com&type=tcp#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
 vless://78ea4c6f-83ea-4140-889f-5e37287c8325@107.181.139.171:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=chrome&pbk=bYWQEASj7rrUvsNWYzY_J50yc1RaafLYKKHHK8rhJy4&sid=11b0a75d9423e3c6&type=tcp&headerType=none#hamedp71%3A%3A%F0%9F%87%AE%F0%9F%87%B3
